@@ -1,0 +1,148 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #D8A7B1;
+}
+
+.head ,.q {
+  text-align: center;
+}
+
+.container {
+  margin: 0 auto;
+  width:450px;
+  height: 500px;
+  background-color: #FFF8E7;
+  box-shadow: 100px 100px 50px #bfbfbf;
+  border-radius: 50px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+.item {
+  text-align: center;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap:50px;
+}
+#date  {
+  font-size: 30px;
+  color:black;
+}
+#descrition {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  padding: 2px;
+}
+
+#descrition::placeholder {
+  color: #000;
+  font-size: 20px;
+}
+label {
+  font-size:25px;
+  border-radius: 20%;
+  margin-bottom: 8px;
+}
+input {
+  width: 100%;
+  height: 50px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  padding-left: 10px;
+ 
+}
+
+#add {
+  background-color:	#FF66CC;
+  color: white;
+  font-size: 28px;
+  padding: 10px;
+  width: 220px;
+  border-radius: 10px;
+  border-width: 0px;
+  cursor: pointer;
+}
+
+
+.inner-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+#list {
+  margin: 0 auto;
+  width:450px;
+  height: 500px;
+  background-color: #FFF8E7;
+
+}
+
+
+
+
+#delete {
+  background-color:#FF66CC;
+  color: white;
+  font-size: 28px;
+  padding: 10px;
+  width: 220px;
+  border-radius: 10px;
+  border-width: 0px;
+  cursor: pointer;
+}
+
+
+.list-item{
+  color:tomato;
+  background-color: #f8f9fa;
+  border-radius: 20px;
+  box-shadow: 4px 4px 8px rgba(0, 0,0.1);
+  gap:20px;
+  padding: 20px;
+}
+.list-item {
+    margin: 10px 0;
+    font-size: 18px;
+}
+.checkbox {
+    transform: scale(1.2);
+    margin-right: 10px;
+}
+
+.list-item {
+  color: black;
+  background-color: #f8f9fa;
+  border-radius: 20px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 15px;
+  margin: 10px 0;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: #FF66CC; /* Optional: pink tick color */
+  margin: 0;
+  padding: 0;
+}
+
+
